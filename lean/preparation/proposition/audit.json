@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A repeated prime is legal. The tuple with all three equal to three represents twenty-seven.",
+      "clause": "primes",
+      "conclusion": "All three factors must be natural primes, so all exceed one. Composite candidate factors are excluded before the sum is accepted.",
+      "definitions": "Membership uses the residue progression and failure of the exact three-prime representation predicate. All three factors must be natural primes, so all exceed one. Composite candidate factors are excluded before the sum is accepted.",
+      "dependencies": "These clauses use natural primality, finite modular residues, ordinary multiplication and order. All three factors must be natural primes, so all exceed one. Composite candidate factors are excluded before the sum is accepted.",
+      "hypotheses": "The represented factors are three odd primes in weakly increasing order, and only the specified progression is tested for exceptions. All three factors must be natural primes, so all exceed one. Composite candidate factors are excluded before the sum is accepted.",
+      "nonvacuity": "A repeated prime is legal. The tuple with all three equal to three represents twenty-seven. This follows from direct evaluation or the independently proved residue and factorization argument.",
+      "quantifiers": "The finiteness claim quantifies over the entire natural exception set, with one existential upper bound. All three factors must be natural primes, so all exceed one. Composite candidate factors are excluded before the sum is accepted.",
+      "scope_and_credit": "The original sequence and question are Karttunen’s. The modulo-three table is credited to the related entry A369252. All three factors must be natural primes, so all exceed one. Composite candidate factors are excluded before the sum is accepted.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two would be prime but is excluded by the explicit oddness conditions. Three is the smallest permitted prime.",
+      "clause": "odd",
+      "conclusion": "The parity of each of the three primes is tested individually. In the modulo-three argument the other two primes are odd, so adding three gives even factors.",
+      "definitions": "Membership uses the residue progression and failure of the exact three-prime representation predicate. The parity of each of the three primes is tested individually. In the modulo-three argument the other two primes are odd, so adding three gives even factors.",
+      "dependencies": "These clauses use natural primality, finite modular residues, ordinary multiplication and order. The parity of each of the three primes is tested individually. In the modulo-three argument the other two primes are odd, so adding three gives even factors.",
+      "hypotheses": "The represented factors are three odd primes in weakly increasing order, and only the specified progression is tested for exceptions. The parity of each of the three primes is tested individually. In the modulo-three argument the other two primes are odd, so adding three gives even factors.",
+      "nonvacuity": "Two would be prime but is excluded by the explicit oddness conditions. Three is the smallest permitted prime. This follows from direct evaluation or the independently proved residue and factorization argument.",
+      "quantifiers": "The finiteness claim quantifies over the entire natural exception set, with one existential upper bound. The parity of each of the three primes is tested individually. In the modulo-three argument the other two primes are odd, so adding three gives even factors.",
+      "scope_and_credit": "The original sequence and question are Karttunen’s. The modulo-three table is credited to the related entry A369252. The parity of each of the three primes is tested individually. In the modulo-three argument the other two primes are odd, so adding three gives even factors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three copies of three pass both comparisons. In the missing residue class, the forced factor three is at the first position.",
+      "clause": "order",
+      "conclusion": "Both comparisons are weak, so a sorted triple includes repeated factors. Sorting preserves the symmetric sum of pairwise products.",
+      "definitions": "Membership uses the residue progression and failure of the exact three-prime representation predicate. Both comparisons are weak, so a sorted triple includes repeated factors. Sorting preserves the symmetric sum of pairwise products.",
+      "dependencies": "These clauses use natural primality, finite modular residues, ordinary multiplication and order. Both comparisons are weak, so a sorted triple includes repeated factors. Sorting preserves the symmetric sum of pairwise products.",
+      "hypotheses": "The represented factors are three odd primes in weakly increasing order, and only the specified progression is tested for exceptions. Both comparisons are weak, so a sorted triple includes repeated factors. Sorting preserves the symmetric sum of pairwise products.",
+      "nonvacuity": "Three copies of three pass both comparisons. In the missing residue class, the forced factor three is at the first position. This follows from direct evaluation or the independently proved residue and factorization argument.",
+      "quantifiers": "The finiteness claim quantifies over the entire natural exception set, with one existential upper bound. Both comparisons are weak, so a sorted triple includes repeated factors. Sorting preserves the symmetric sum of pairwise products.",
+      "scope_and_credit": "The original sequence and question are Karttunen’s. The modulo-three table is credited to the related entry A369252. Both comparisons are weak, so a sorted triple includes repeated factors. Sorting preserves the symmetric sum of pairwise products.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Substituting three for the first prime yields three times the second plus three times the third plus their product. Adding nine factors this exactly.",
+      "clause": "products",
+      "conclusion": "The equality uses exactly three pairwise products, each occurring once, with no linear or triple-product term.",
+      "definitions": "Membership uses the residue progression and failure of the exact three-prime representation predicate. The equality uses exactly three pairwise products, each occurring once, with no linear or triple-product term.",
+      "dependencies": "These clauses use natural primality, finite modular residues, ordinary multiplication and order. The equality uses exactly three pairwise products, each occurring once, with no linear or triple-product term.",
+      "hypotheses": "The represented factors are three odd primes in weakly increasing order, and only the specified progression is tested for exceptions. The equality uses exactly three pairwise products, each occurring once, with no linear or triple-product term.",
+      "nonvacuity": "Substituting three for the first prime yields three times the second plus three times the third plus their product. Adding nine factors this exactly. This follows from direct evaluation or the independently proved residue and factorization argument.",
+      "quantifiers": "The finiteness claim quantifies over the entire natural exception set, with one existential upper bound. The equality uses exactly three pairwise products, each occurring once, with no linear or triple-product term.",
+      "scope_and_credit": "The original sequence and question are Karttunen’s. The modulo-three table is credited to the related entry A369252. The equality uses exactly three pairwise products, each occurring once, with no linear or triple-product term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The constructive exceptions have residue seven modulo twelve and are therefore inside the original progression.",
+      "clause": "progression",
+      "conclusion": "The exception set is restricted to residue three modulo four. There is no further restriction to a particular residue modulo twelve.",
+      "definitions": "Membership uses the residue progression and failure of the exact three-prime representation predicate. The exception set is restricted to residue three modulo four. There is no further restriction to a particular residue modulo twelve.",
+      "dependencies": "These clauses use natural primality, finite modular residues, ordinary multiplication and order. The exception set is restricted to residue three modulo four. There is no further restriction to a particular residue modulo twelve.",
+      "hypotheses": "The represented factors are three odd primes in weakly increasing order, and only the specified progression is tested for exceptions. The exception set is restricted to residue three modulo four. There is no further restriction to a particular residue modulo twelve.",
+      "nonvacuity": "The constructive exceptions have residue seven modulo twelve and are therefore inside the original progression. This follows from direct evaluation or the independently proved residue and factorization argument.",
+      "quantifiers": "The finiteness claim quantifies over the entire natural exception set, with one existential upper bound. The exception set is restricted to residue three modulo four. There is no further restriction to a particular residue modulo twelve.",
+      "scope_and_credit": "The original sequence and question are Karttunen’s. The modulo-three table is credited to the related entry A369252. The exception set is restricted to residue three modulo four. There is no further restriction to a particular residue modulo twelve.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nineteen is the first example in the constructed family, obtained from the prime seven. Twenty-seven is represented and is not an exception.",
+      "clause": "missing",
+      "conclusion": "For an input in the progression, the negated representation predicate excludes every sorted triple of odd primes, with repetitions allowed.",
+      "definitions": "Membership uses the residue progression and failure of the exact three-prime representation predicate. For an input in the progression, the negated representation predicate excludes every sorted triple of odd primes, with repetitions allowed.",
+      "dependencies": "These clauses use natural primality, finite modular residues, ordinary multiplication and order. For an input in the progression, the negated representation predicate excludes every sorted triple of odd primes, with repetitions allowed.",
+      "hypotheses": "The represented factors are three odd primes in weakly increasing order, and only the specified progression is tested for exceptions. For an input in the progression, the negated representation predicate excludes every sorted triple of odd primes, with repetitions allowed.",
+      "nonvacuity": "Nineteen is the first example in the constructed family, obtained from the prime seven. Twenty-seven is represented and is not an exception. This follows from direct evaluation or the independently proved residue and factorization argument.",
+      "quantifiers": "The finiteness claim quantifies over the entire natural exception set, with one existential upper bound. For an input in the progression, the negated representation predicate excludes every sorted triple of odd primes, with repetitions allowed.",
+      "scope_and_credit": "The original sequence and question are Karttunen’s. The modulo-three table is credited to the related entry A369252. For an input in the progression, the negated representation predicate excludes every sorted triple of odd primes, with repetitions allowed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For every proposed bound, choose a larger prime congruent to one modulo three. Its associated exception exceeds the bound.",
+      "clause": "finite",
+      "conclusion": "The proposition asks for one fixed natural bound on every exception. Unbounded members of the exception set refute it.",
+      "definitions": "Membership uses the residue progression and failure of the exact three-prime representation predicate. The proposition asks for one fixed natural bound on every exception. Unbounded members of the exception set refute it.",
+      "dependencies": "These clauses use natural primality, finite modular residues, ordinary multiplication and order. The proposition asks for one fixed natural bound on every exception. Unbounded members of the exception set refute it.",
+      "hypotheses": "The represented factors are three odd primes in weakly increasing order, and only the specified progression is tested for exceptions. The proposition asks for one fixed natural bound on every exception. Unbounded members of the exception set refute it.",
+      "nonvacuity": "For every proposed bound, choose a larger prime congruent to one modulo three. Its associated exception exceeds the bound. This follows from direct evaluation or the independently proved residue and factorization argument.",
+      "quantifiers": "The finiteness claim quantifies over the entire natural exception set, with one existential upper bound. The proposition asks for one fixed natural bound on every exception. Unbounded members of the exception set refute it.",
+      "scope_and_credit": "The original sequence and question are Karttunen’s. The modulo-three table is credited to the related entry A369252. The proposition asks for one fixed natural bound on every exception. Unbounded members of the exception set refute it.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7c8972b72072d4f49d3de6fbaa6fd9ebff5fc522f02384a76bb92954e9eaec2a",
+  "repository": "lean4human/L4H-20261226-071118-EB41-KarttunenOddPrimeExceptionsFinite",
+  "reviewer_operation": "site-review-cIewtPyFyuZ3gZGHsOkmLZTXBl-eteMsefBVXCn4uck",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The finite-bound formulation is equivalent to finiteness for a subset of the natural numbers. The exact frozen predicate checks every positive number in the required residue progression against sorted triples of odd primes, with repetition allowed. Its negation was proved using an explicit unbounded family of exceptions.",
+  "source_digest": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84",
+  "target_id": "proposition"
+}

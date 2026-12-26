@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "three odd primes",
+      "id": "primes",
+      "lean_fragment": "Nat.Prime p ∧ Nat.Prime q ∧ Nat.Prime r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "three odd primes",
+      "id": "odd",
+      "lean_fragment": "p % 2 = 1 ∧ q % 2 = 1 ∧ r % 2 = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "p <= q <= r",
+      "id": "order",
+      "lean_fragment": "p ≤ q ∧ q ≤ r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "p*q + p*r + q*r",
+      "id": "products",
+      "lean_fragment": "p * q + p * r + q * r = k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "4m+3",
+      "id": "progression",
+      "lean_fragment": "k % 4 = 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "no representation",
+      "id": "missing",
+      "lean_fragment": "¬ primeProductSum k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "this sequence might be finite",
+      "id": "finite",
+      "lean_fragment": "∃ B : ℕ, ∀ k : ℕ, missedPrimeSum k → k ≤ B",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e9aa4a6e2cd43cd4bbc7835ffd4c7c34f7164331",
+  "reading": {
+    "en": {
+      "contribution": "The question asks for a single bound covering all admissible residue classes. It has no proposed numerical cutoff.",
+      "credit": "Antti Karttunen asks about the full sequence. In his related entries he distinguishes three residue classes and suggests that one of them contains infinitely many exceptions.",
+      "motivation": "The number of exceptions changes sharply from one residue class to another. Does the entire list eventually stop?",
+      "statement": "Call a positive integer $k$ an exception if $k\\equiv 3\\pmod 4$ and there are no odd primes $p\\le q\\le r$ such that\n$$k=pq+pr+qr.$$\nThe three primes need not be distinct.\n\nAre there only finitely many exceptions? Equivalently, does there exist an integer $B\\ge0$ such that every $k>B$ with $k\\equiv3\\pmod4$ admits such a representation?",
+      "title": "Are there only finitely many exceptions to Karttunen’s three-prime representation"
+    },
+    "zh": {
+      "contribution": "问题要求一个界同时适用于所有允许的剩余类，原文没有指定这个界的数值。",
+      "credit": "Antti Karttunen 询问整个数列是否有限。他在相关条目中区分了三个剩余类，还指出其中一类似乎含有无穷多个例外。",
+      "motivation": "不同剩余类里的例外数目相差很大。整张例外表最终会停止增长吗？",
+      "statement": "若正整数 $k$ 满足 $k\\equiv3\\pmod4$，且不存在满足\n$$k=pq+pr+qr$$\n的三个奇素数 $p\\le q\\le r$，就称 $k$ 为例外。三个素数允许重复。\n\n例外是否只有有限个？等价地，是否存在整数 $B\\ge0$，使每个满足 $k>B$ 且 $k\\equiv3\\pmod4$ 的整数 $k$ 都有上述表示？",
+      "title": "三个奇素数的两两乘积之和能否表示除有限个例外以外的所有模四余三的数"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-071118-EB41-KarttunenOddPrimeExceptionsFinite",
+  "review_scope": {
+    "boundary_cases": "The residues three, seven and eleven modulo twelve all count. The cutoff suggested elsewhere for the last class is not assumed.",
+    "correspondence": {
+      "conclusion": "A single natural number bounds every exception.",
+      "correspondence": "The exception predicate combines the required remainder with the absence of an ordered triple. A subset of the natural numbers is finite exactly when some natural number bounds it. The formula leaves the bound free to be chosen and includes all three relevant residues modulo twelve.",
+      "definitions": "Positive integers congruent to three modulo four and nondecreasing triples of odd primes. Repetitions are allowed.",
+      "hypotheses": "Every positive integer in the specified progression, with no upper limit.",
+      "reviewer": "site-review-cIewtPyFyuZ3gZGHsOkmLZTXBl-eteMsefBVXCn4uck",
+      "scope": "The residues three, seven and eleven modulo twelve all count. The cutoff suggested elsewhere for the last class is not assumed.",
+      "source_statement": "Call a positive integer $k$ an exception if $k\\equiv 3\\pmod 4$ and there are no odd primes $p\\le q\\le r$ such that\n$$k=pq+pr+qr.$$\nThe three primes need not be distinct.\n\nAre there only finitely many exceptions? Equivalently, does there exist an integer $B\\ge0$ such that every $k>B$ with $k\\equiv3\\pmod4$ admits such a representation?"
+    },
+    "dependencies": "Natural primality, remainder, ordering and elementary arithmetic.",
+    "domains": "Positive integers congruent to three modulo four and nondecreasing triples of odd primes. Repetitions are allowed.",
+    "nonvacuity": "Three is an exception, whereas twenty seven is represented by three identical primes.",
+    "preparer": "site-publication-e9aa4a6e2cd43cd4bbc7835ffd4c7c34f7164331",
+    "reviewer": "site-review-cIewtPyFyuZ3gZGHsOkmLZTXBl-eteMsefBVXCn4uck",
+    "source_sha256": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84",
+    "target_digest": "b906f1685a6b31647f3fc246f2b20148cce21f3e6cdca5a0bed08a1cb2dfe304"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Antti Karttunen"
+    ],
+    "locator": "Antti Karttunen, OEIS A369056, revision twenty five, lines five through eight, definition of the exceptions and question on whether the whole sequence is finite.",
+    "path": "README.md",
+    "prior_credit": "Antti Karttunen asks about the full sequence. In his related entries he distinguishes three residue classes and suggests that one of them contains infinitely many exceptions.",
+    "revision": "e9aa4a6e2cd43cd4bbc7835ffd4c7c34f7164331",
+    "sha256": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84"
+  },
+  "source_digest": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84",
+  "sources": {
+    "README.md": {
+      "sha256": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef primeProductSum (k : ℕ) : Prop :=\n  ∃ p q r : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ Nat.Prime r ∧\n    p % 2 = 1 ∧ q % 2 = 1 ∧ r % 2 = 1 ∧ p ≤ q ∧ q ≤ r ∧\n    p * q + p * r + q * r = k\n\ndef missedPrimeSum (k : ℕ) : Prop :=\n  k % 4 = 3 ∧ ¬ primeProductSum k\n\ndef wishpool_target_prop : Prop :=\n  ∃ B : ℕ, ∀ k : ℕ, missedPrimeSum k → k ≤ B\n",
+    "state": "preparing",
+    "target_digest": "b906f1685a6b31647f3fc246f2b20148cce21f3e6cdca5a0bed08a1cb2dfe304"
+  },
+  "target_id": "proposition"
+}
