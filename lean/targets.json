@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-071118-EB41-KarttunenOddPrimeExceptionsFinite",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b906f1685a6b31647f3fc246f2b20148cce21f3e6cdca5a0bed08a1cb2dfe304",
+      "source": {
+        "revision": "e9aa4a6e2cd43cd4bbc7835ffd4c7c34f7164331",
+        "path": "README.md",
+        "sha256": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84",
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "Antti Karttunen, OEIS A369056, revision twenty five, lines five through eight, definition of the exceptions and question on whether the whole sequence is finite.",
+        "prior_credit": "Antti Karttunen asks about the full sequence. In his related entries he distinguishes three residue classes and suggests that one of them contains infinitely many exceptions."
+      },
+      "reading": {
+        "en": {
+          "statement": "Call a positive integer $k$ an exception if $k\\equiv 3\\pmod 4$ and there are no odd primes $p\\le q\\le r$ such that\n$$k=pq+pr+qr.$$\nThe three primes need not be distinct.\n\nAre there only finitely many exceptions? Equivalently, does there exist an integer $B\\ge0$ such that every $k>B$ with $k\\equiv3\\pmod4$ admits such a representation?",
+          "title": "Are there only finitely many exceptions to Karttunen’s three-prime representation",
+          "value": "The question asks for a single bound covering all admissible residue classes. It has no proposed numerical cutoff."
+        },
+        "zh": {
+          "statement": "若正整数 $k$ 满足 $k\\equiv3\\pmod4$，且不存在满足\n$$k=pq+pr+qr$$\n的三个奇素数 $p\\le q\\le r$，就称 $k$ 为例外。三个素数允许重复。\n\n例外是否只有有限个？等价地，是否存在整数 $B\\ge0$，使每个满足 $k>B$ 且 $k\\equiv3\\pmod4$ 的整数 $k$ 都有上述表示？",
+          "title": "三个奇素数的两两乘积之和能否表示除有限个例外以外的所有模四余三的数",
+          "value": "问题要求一个界同时适用于所有允许的剩余类，原文没有指定这个界的数值。"
+        }
+      }
+    }
+  }
 }
