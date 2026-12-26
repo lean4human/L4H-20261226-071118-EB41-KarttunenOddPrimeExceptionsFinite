@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b906f1685a6b31647f3fc246f2b20148cce21f3e6cdca5a0bed08a1cb2dfe304",
-      "source": {
-        "revision": "e9aa4a6e2cd43cd4bbc7835ffd4c7c34f7164331",
-        "path": "README.md",
-        "sha256": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84",
-        "authors": [
-          "Antti Karttunen"
-        ],
-        "locator": "Antti Karttunen, OEIS A369056, revision twenty five, lines five through eight, definition of the exceptions and question on whether the whole sequence is finite.",
-        "prior_credit": "Antti Karttunen asks about the full sequence. In his related entries he distinguishes three residue classes and suggests that one of them contains infinitely many exceptions."
-      },
       "reading": {
         "en": {
           "statement": "Call a positive integer $k$ an exception if $k\\equiv 3\\pmod 4$ and there are no odd primes $p\\le q\\le r$ such that\n$$k=pq+pr+qr.$$\nThe three primes need not be distinct.\n\nAre there only finitely many exceptions? Equivalently, does there exist an integer $B\\ge0$ such that every $k>B$ with $k\\equiv3\\pmod4$ admits such a representation?",
@@ -35,7 +23,43 @@
           "title": "三个奇素数的两两乘积之和能否表示除有限个例外以外的所有模四余三的数",
           "value": "问题要求一个界同时适用于所有允许的剩余类，原文没有指定这个界的数值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The residues three, seven and eleven modulo twelve all count. The cutoff suggested elsewhere for the last class is not assumed.",
+        "correspondence": {
+          "conclusion": "A single natural number bounds every exception.",
+          "correspondence": "The exception predicate combines the required remainder with the absence of an ordered triple. A subset of the natural numbers is finite exactly when some natural number bounds it. The formula leaves the bound free to be chosen and includes all three relevant residues modulo twelve.",
+          "definitions": "Positive integers congruent to three modulo four and nondecreasing triples of odd primes. Repetitions are allowed.",
+          "hypotheses": "Every positive integer in the specified progression, with no upper limit.",
+          "reviewer": "site-review-cIewtPyFyuZ3gZGHsOkmLZTXBl-eteMsefBVXCn4uck",
+          "scope": "The residues three, seven and eleven modulo twelve all count. The cutoff suggested elsewhere for the last class is not assumed.",
+          "source_statement": "Call a positive integer $k$ an exception if $k\\equiv 3\\pmod 4$ and there are no odd primes $p\\le q\\le r$ such that\n$$k=pq+pr+qr.$$\nThe three primes need not be distinct.\n\nAre there only finitely many exceptions? Equivalently, does there exist an integer $B\\ge0$ such that every $k>B$ with $k\\equiv3\\pmod4$ admits such a representation?"
+        },
+        "dependencies": "Natural primality, remainder, ordering and elementary arithmetic.",
+        "domains": "Positive integers congruent to three modulo four and nondecreasing triples of odd primes. Repetitions are allowed.",
+        "evidence": {
+          "audit_sha256": "2385c932cfa9743dbfcfc459ad5e19d5381c0cec67a25e16a9671a6c561be948",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7c8972b72072d4f49d3de6fbaa6fd9ebff5fc522f02384a76bb92954e9eaec2a"
+        },
+        "nonvacuity": "Three is an exception, whereas twenty seven is represented by three identical primes.",
+        "preparer": "site-publication-e9aa4a6e2cd43cd4bbc7835ffd4c7c34f7164331",
+        "reviewer": "site-review-cIewtPyFyuZ3gZGHsOkmLZTXBl-eteMsefBVXCn4uck",
+        "source_sha256": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84",
+        "target_digest": "b906f1685a6b31647f3fc246f2b20148cce21f3e6cdca5a0bed08a1cb2dfe304"
+      },
+      "source": {
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "Antti Karttunen, OEIS A369056, revision twenty five, lines five through eight, definition of the exceptions and question on whether the whole sequence is finite.",
+        "path": "README.md",
+        "prior_credit": "Antti Karttunen asks about the full sequence. In his related entries he distinguishes three residue classes and suggests that one of them contains infinitely many exceptions.",
+        "revision": "e9aa4a6e2cd43cd4bbc7835ffd4c7c34f7164331",
+        "sha256": "80469f42ea5ff5798e4f3aff476aed3edaab448e4c5dad484ef168c039cc4b84"
+      },
+      "state": "ready",
+      "target_digest": "b906f1685a6b31647f3fc246f2b20148cce21f3e6cdca5a0bed08a1cb2dfe304"
     }
   }
 }
